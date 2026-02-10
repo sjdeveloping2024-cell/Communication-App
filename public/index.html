@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotspot Voice Call</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Hotspot Voice Call</h1>
+  <div id="status">Disconnected</div>
+
+  <div id="distance-meter">Distance: 0 m</div>
+  <div id="warning" style="color:red; display:none;">Out of range! Call muted.</div>
+
+  <button id="call-btn">Call</button>
+  <button id="end-btn">End Call</button>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
